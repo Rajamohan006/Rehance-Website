@@ -1,0 +1,568 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rehance — AI-Powered Conversation Coach & Smart Keyboard</title>
+    <meta name="description" content="Rehance is an Android app that helps you rehearse real-life conversations in a safe space — powered by guided AI sessions and featuring a custom smart keyboard built right in.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Transparent Navbar -->
+    <header class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo" id="nav-logo">
+                <svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <rect width="36" height="36" rx="10" fill="url(#logo-grad)"/>
+                    <path d="M12 10H19C22.3137 10 25 12.6863 25 16C25 19.3137 22.3137 22 19 22H16V26H12V10ZM19 18C20.1046 18 21 17.1046 21 16C21 14.8954 20.1046 14 19 14H16V18H19Z" fill="white"/>
+                    <circle cx="21" cy="16" r="1.5" fill="#D0BCFF"/>
+                    <path d="M16 26H22" stroke="#D0BCFF" stroke-width="2" stroke-linecap="round"/>
+                    <defs>
+                        <linearGradient id="logo-grad" x1="0" y1="0" x2="36" y2="36" gradientUnits="userSpaceOnUse">
+                            <stop stop-color="#6650a4"/>
+                            <stop offset="1" stop-color="#a855f7"/>
+                        </linearGradient>
+                    </defs>
+                </svg>
+                <span class="logo-text">Rehance</span>
+            </a>
+            <nav class="nav-links" id="nav-links">
+                <a href="#features" class="nav-link">Features</a>
+                <a href="#demo" class="nav-link">Keyboard Demo</a>
+                <a href="#legal" class="nav-link" id="legal-nav-btn">Privacy & Terms</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+            <div class="nav-cta">
+                <a href="#download" class="btn btn-primary btn-sm">Get App</a>
+            </div>
+            <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle navigation">
+                <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16m-7 6h7"/>
+                </svg>
+            </button>
+        </div>
+    </header>
+
+    <!-- Mobile Drawer -->
+    <div class="mobile-nav" id="mobile-nav">
+        <a href="#features" class="mobile-link">Features</a>
+        <a href="#demo" class="mobile-link">Keyboard Demo</a>
+        <a href="#legal" class="mobile-link" id="mobile-legal-btn">Privacy & Terms</a>
+        <a href="#contact" class="mobile-link">Contact</a>
+        <a href="#download" class="btn btn-primary btn-block">Download App</a>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-bg-glow"></div>
+        <div class="container hero-container">
+            <div class="hero-content">
+                <div class="badge-container">
+                    <span class="hero-badge">✨ AI-Powered Conversation Assistant</span>
+                </div>
+                <h1 class="hero-title">Walk in prepared.<br><span class="gradient-text">Walk out successful.</span></h1>
+                <p class="hero-subtitle">
+                    An Android app designed to help you rehearse real-life conversations in a safe space — powered by guided AI sessions and featuring a custom smart keyboard built right in.
+                </p>
+                <div class="hero-actions">
+                    <a href="#download" class="btn btn-primary btn-lg">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M5 3h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2m10.7 7.7L12 7.03 8.3 10.7H11v4.6h2v-4.6h2.7M17 17H7v2h10v-2z"/>
+                        </svg>
+                        Download APK
+                    </a>
+                    <a href="#demo" class="btn btn-secondary btn-lg">Try Keyboard Demo</a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-number">15+</span>
+                        <span class="stat-label">Languages Supported</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">Groq & Gemini</span>
+                        <span class="stat-label">Dual AI Core</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">100%</span>
+                        <span class="stat-label">Privacy Minded</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="hero-mockup-wrapper">
+                <div class="phone-mockup">
+                    <div class="phone-camera"></div>
+                    <div class="phone-screen">
+                        <div class="app-header">
+                            <div class="app-title-group">
+                                <span class="app-dot green"></span>
+                                <div>
+                                    <h4 class="app-title-text">Salary Negotiation</h4>
+                                    <p class="app-subtitle-text">Practice with AI Coach</p>
+                                </div>
+                            </div>
+                            <span class="app-badge-premium">PREMIUM</span>
+                        </div>
+                        <div class="app-chat-area">
+                            <div class="chat-date">Today</div>
+                            <div class="chat-message coach">
+                                <div class="message-bubble">
+                                    Thanks for coming in. I understand you wanted to discuss your compensation details today.
+                                </div>
+                                <span class="message-time">10:42 AM</span>
+                            </div>
+                            <div class="chat-message user">
+                                <div class="message-bubble">
+                                    Yes, I'd like to discuss aligning my base salary with market standards, especially given the expanded responsibilities I took on this quarter.
+                                </div>
+                                <span class="message-time">10:43 AM</span>
+                            </div>
+                            <div class="chat-message coach">
+                                <div class="message-bubble typing">
+                                    <span class="dot"></span>
+                                    <span class="dot"></span>
+                                    <span class="dot"></span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="app-input-area">
+                            <div class="app-input-box">Type response...</div>
+                            <button class="app-send-btn">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="mockup-glow"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features" id="features">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Key Features</span>
+                <h2 class="section-title">Communicate with Absolute Confidence</h2>
+                <p class="section-subtitle">Rehance provides you with the interactive toolsets and real-time AI assistance required to tackle high-stakes conversations.</p>
+            </div>
+            
+            <div class="features-grid">
+                <!-- Feature Card 1 -->
+                <div class="feature-card">
+                    <div class="feature-icon-wrapper">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M8 10h.01M12 10h.01M16 10h.01" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">🎭 Conversation Rehearsal</h3>
+                    <p class="feature-description">
+                        Practice difficult scenarios categorized by category: Work, Relationships, Family, and Personal Growth. Receive instantaneous AI coaching feedback and actionable conversation scores.
+                    </p>
+                    <ul class="feature-bullets">
+                        <li>Guided AI-powered feedback & streaks</li>
+                        <li>Realistic dialog scripting & prompts</li>
+                        <li>Session history and progression trackers</li>
+                    </ul>
+                </div>
+
+                <!-- Feature Card 2 -->
+                <div class="feature-card">
+                    <div class="feature-icon-wrapper">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="2" y="4" width="20" height="16" rx="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M6 8h.01M10 8h.01M14 8h.01M18 8h.01M6 12h.01M10 12h.01M14 12h.01M18 12h.01M7 16h10" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">⌨️ SpeakUp AI Keyboard</h3>
+                    <p class="feature-description">
+                        A full-fledged custom Android system keyboard (IME) equipped with deep LLM writing capabilities powered by Groq and Gemini APIs. Write naturally, then upgrade your text instantly.
+                    </p>
+                    <ul class="feature-bullets">
+                        <li>Real-time context completions</li>
+                        <li>Built-in voice input for hands-free drafting</li>
+                        <li>Custom font selections, themes, and haptics</li>
+                    </ul>
+                </div>
+
+                <!-- Feature Card 3 -->
+                <div class="feature-card">
+                    <div class="feature-icon-wrapper">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 1a11 11 0 1 0 11 11A11 11 0 0 0 12 1zm0 20a9 9 0 1 1 9-9 9 9 0 0 1-9 9z" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M12 7v5l3 3" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">🚨 Emergency Voice Coach</h3>
+                    <p class="feature-description">
+                        Stuck in a stressful conversation? Toggle our quick-access floating assistant widget to get live speech prompts, talking points, and calming feedback on demand.
+                    </p>
+                    <ul class="feature-bullets">
+                        <li>Overlay floating button fits on top of any app</li>
+                        <li>Whisper-quiet voice transcription</li>
+                        <li>Instant recommendations for tense moments</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Keyboard Demo Section -->
+    <section class="demo-section" id="demo">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Interactive Preview</span>
+                <h2 class="section-title">Test the SpeakUp Keyboard</h2>
+                <p class="section-subtitle">Experience how the Groq-powered suggestion engine drafts smart text variations depending on your conversation target.</p>
+            </div>
+
+            <div class="demo-grid">
+                <!-- Scenario Chooser Sidebar -->
+                <div class="scenario-panel">
+                    <h3 class="panel-heading">Choose a Scenario</h3>
+                    <div class="scenario-list">
+                        <button class="scenario-btn active" data-scenario="raise">
+                            <span class="scenario-emoji">💼</span>
+                            <div class="scenario-btn-text">
+                                <strong>Salary Negotiation</strong>
+                                <span>Talk to your manager</span>
+                            </div>
+                        </button>
+                        <button class="scenario-btn" data-scenario="boundary">
+                            <span class="scenario-emoji">🛡️</span>
+                            <div class="scenario-btn-text">
+                                <strong>Setting Boundaries</strong>
+                                <span>Declining weekend work</span>
+                            </div>
+                        </button>
+                        <button class="scenario-btn" data-scenario="decline">
+                            <span class="scenario-emoji">🎉</span>
+                            <div class="scenario-btn-text">
+                                <strong>Declining Invitation</strong>
+                                <span>Saying no to social events</span>
+                            </div>
+                        </button>
+                    </div>
+                    <div class="scenario-info-box">
+                        <h4>💡 Pro Tip:</h4>
+                        <p>The suggestions bar updates in real-time. Tap a suggestion pill on the simulated keyboard to complete your message!</p>
+                    </div>
+                </div>
+
+                <!-- Keyboard Simulator Main View -->
+                <div class="simulator-wrapper">
+                    <div class="sim-phone">
+                        <div class="sim-phone-header">
+                            <div class="sim-phone-speaker"></div>
+                        </div>
+                        <div class="sim-phone-screen">
+                            <!-- App View (Compose Email) -->
+                            <div class="sim-app-window">
+                                <div class="sim-app-header">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M19 12H5M12 19l-7-7 7-7" stroke-linecap="round" stroke-linejoin="round"/>
+                                    </svg>
+                                    <span>New Message</span>
+                                </div>
+                                <div class="sim-app-composer">
+                                    <div class="composer-field">
+                                        <span class="field-label">To:</span>
+                                        <span class="field-value" id="composer-to">Manager</span>
+                                    </div>
+                                    <div class="composer-field">
+                                        <span class="field-label">Subject:</span>
+                                        <span class="field-value" id="composer-subject">Discussion regarding role</span>
+                                    </div>
+                                    <div class="composer-body-wrapper">
+                                        <div class="composer-body" id="keyboard-textbox">I wanted to discuss my compensation...</div>
+                                        <span class="cursor-blink">|</span>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <!-- Custom Keyboard Container -->
+                            <div class="virtual-keyboard">
+                                <!-- Keyboard Top Suggestion Bar -->
+                                <div class="suggestions-bar">
+                                    <div class="suggestion-logo">
+                                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                            <rect width="24" height="24" rx="6" fill="#6650a4"/>
+                                            <path d="M8 7H13C15.2 7 17 8.8 17 11C17 13.2 15.2 15 13 15H10V18H8V7ZM13 13C14.1 13 15 12.1 15 11C15 9.9 14.1 9 13 9H10V13H13Z" fill="white"/>
+                                        </svg>
+                                    </div>
+                                    <div class="suggestions-list" id="suggestions-list">
+                                        <!-- Javascript fills suggestions here -->
+                                        <button class="suggestion-pill">...loading</button>
+                                        <button class="suggestion-pill">...loading</button>
+                                        <button class="suggestion-pill">...loading</button>
+                                    </div>
+                                </div>
+                                
+                                <!-- Keyboard Keys Grid (QWERTY layout representation) -->
+                                <div class="keyboard-keys">
+                                    <div class="key-row">
+                                        <button class="key">q</button><button class="key">w</button><button class="key">e</button><button class="key">r</button><button class="key">t</button><button class="key">y</button><button class="key">u</button><button class="key">i</button><button class="key">o</button><button class="key">p</button>
+                                    </div>
+                                    <div class="key-row">
+                                        <div class="spacer-half"></div>
+                                        <button class="key">a</button><button class="key">s</button><button class="key">d</button><button class="key">f</button><button class="key">g</button><button class="key">h</button><button class="key">j</button><button class="key">k</button><button class="key">l</button>
+                                        <div class="spacer-half"></div>
+                                    </div>
+                                    <div class="key-row">
+                                        <button class="key fn-key">
+                                            <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24">
+                                                <path d="M12 2L4 10h5v12h6V10h5L12 2z"/>
+                                            </svg>
+                                        </button>
+                                        <button class="key">z</button><button class="key">x</button><button class="key">c</button><button class="key">v</button><button class="key">b</button><button class="key">n</button><button class="key">m</button>
+                                        <button class="key fn-key backspace" id="kb-backspace">
+                                            <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                                <path d="M21 4H8l-7 8 7 8h13a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zM18 9l-6 6m0-6l6 6" stroke-linecap="round" stroke-linejoin="round"/>
+                                            </svg>
+                                        </button>
+                                    </div>
+                                    <div class="key-row">
+                                        <button class="key fn-key">123</button>
+                                        <button class="key fn-key">
+                                            <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24">
+                                                <path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/>
+                                            </svg>
+                                        </button>
+                                        <button class="key space-key" id="kb-space">space</button>
+                                        <button class="key">.</button>
+                                        <button class="key fn-key action-key" id="kb-enter">
+                                            <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                                <path stroke-linecap="round" stroke-linejoin="round" d="M13 5l7 7-7 7M5 5l7 7-7 7"/>
+                                            </svg>
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Legal Section (Tabbed Document Panel) -->
+    <section class="legal-section" id="legal">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Terms & Privacy</span>
+                <h2 class="section-title">Compliance and Transparency</h2>
+                <p class="section-subtitle">We build Rehance with complete user privacy in mind. Please read how we process your text suggestions and keep your voice inputs safe.</p>
+            </div>
+
+            <!-- Tabs Controls -->
+            <div class="legal-tabs-header">
+                <button class="legal-tab-btn active" data-tab="privacy">Privacy Policy</button>
+                <button class="legal-tab-btn" data-tab="terms">Terms of Service</button>
+            </div>
+
+            <!-- Tab Contents -->
+            <div class="legal-tabs-content">
+                <!-- Privacy Policy Content -->
+                <div class="tab-pane active" id="tab-privacy">
+                    <div class="legal-document">
+                        <h3>Rehance Privacy Policy</h3>
+                        <p class="last-updated">Last Updated: July 10, 2026</p>
+                        
+                        <p>This Privacy Policy describes how Rehance ("we", "our", or "us") collects, uses, and protects your information when you use the Rehance Android Application (the "App") and our website services.</p>
+
+                        <h4>1. Information We Collect and Process</h4>
+                        <p>We are committed to collecting only the minimum amount of data required to provide the core services of our application:</p>
+                        <ul>
+                            <li><strong>Keyboard Inputs (SpeakUp AI Keyboard):</strong> To generate smart writing suggestions, the app securely transmits portions of typed text in the active composer field to the selected LLM APIs (Groq and Gemini). Keystrokes are processed strictly on demand, transiently. Keystrokes are <strong>never</strong> logged, stored long-term on any server, or utilized to train future language models.</li>
+                            <li><strong>Voice Transcriptions:</strong> Microphone access is used exclusively when you engage the SpeakUp Voice Input or the floating Emergency Voice Coach. Voice recordings are converted to text immediately via local or cloud-based speech-to-text API services and are discarded instantly. We do not store or upload raw audio files.</li>
+                            <li><strong>App Data & History:</strong> Your rehearsal history, scores, and practice streak metrics are stored entirely locally on your device within an encrypted Room Database. They are not uploaded to our servers unless backup services are explicitly enabled by you.</li>
+                            <li><strong>Payment Details:</strong> Premium purchases are processed securely through Google Play Billing. We do not receive, collect, or store your credit card details or financial credentials.</li>
+                        </ul>
+
+                        <h4>2. Third-Party Integrations</h4>
+                        <p>Rehance works with third-party service providers to deliver AI modeling and operational capabilities. These services include:</p>
+                        <ul>
+                            <li><strong>Groq API / Gemini API:</strong> Utilized for context analysis and text generation. You can refer to Google's Privacy Policy and Groq's Privacy guidelines regarding transit processing.</li>
+                            <li><strong>Google AdMob:</strong> Standard ad units are served in the free version. AdMob may utilize unique device advertising IDs for delivering contextual ads.</li>
+                        </ul>
+
+                        <h4>3. Data Security and Deletion</h4>
+                        <p>Since your application history is saved locally on-device, you maintain complete custody over your data. You may delete all local history and settings directly by selecting "Clear Data" inside the Android System App Settings or by uninstalling the application.</p>
+
+                        <h4>4. Children's Privacy</h4>
+                        <p>Our app does not target nor collect personal identifiers from children under the age of 13. If you believe we have inadvertently processed data for a child under 13, please contact us immediately.</p>
+
+                        <h4>5. Contact Us</h4>
+                        <p>For questions or support regarding this privacy policy, contact our support team at <a href="mailto:rajamohanreddysura123@gmail.com">rajamohanreddysura123@gmail.com</a>.</p>
+                    </div>
+                </div>
+
+                <!-- Terms of Service Content -->
+                <div class="tab-pane" id="tab-terms">
+                    <div class="legal-document">
+                        <h3>Rehance Terms of Service</h3>
+                        <p class="last-updated">Last Updated: July 10, 2026</p>
+
+                        <p>By downloading, installing, or accessing the Rehance Android Application (the "App"), you agree to be bound by these Terms of Service. If you do not agree to these terms, do not install or use the App.</p>
+
+                        <h4>1. License Grant</h4>
+                        <p>We grant you a personal, non-transferable, non-sublicensable, revocable license to install and run the App on compatible Android hardware, strictly for your personal, non-commercial use.</p>
+
+                        <h4>2. Acceptable Use</h4>
+                        <p>You agree to use the App, including the virtual custom keyboard features, responsibly. You shall not:</p>
+                        <ul>
+                            <li>Attempt to decompile, reverse-engineer, or disassemble any part of the compiled APK.</li>
+                            <li>Use the Groq or Gemini API endpoints integrated within the App to generate abusive, harassing, illegal, or spam material.</li>
+                            <li>Incur excessive API requests or spam endpoints in a manner that degrades service performance for other users.</li>
+                        </ul>
+
+                        <h4>3. Subscriptions and Billing</h4>
+                        <p>Rehance offers optional Premium subscriptions and one-time unlocks via Google Play Billing. Transactions are subject to Google Play's standard Terms of Service and refund rules. Subscription renewals occur automatically unless cancelled in your Google Play Store Account settings at least 24 hours prior to billing.</p>
+
+                        <h4>4. AI Content Disclaimer</h4>
+                        <p>Rehance uses advanced artificial intelligence to provide coached dialogue practice and text styling suggestions. You acknowledge that AI-generated suggestions are experimental and provided "as-is". We do not guarantee the factual accuracy, utility, or correctness of generated phrases. Use of suggestions is entirely at your own discretion.</p>
+
+                        <h4>5. Limitation of Liability</h4>
+                        <p>To the maximum extent permitted by applicable law, Rehance and its developer shall not be liable for any indirect, incidental, or consequential damages resulting from the use or inability to use the application. In no event shall our total liability exceed the fees paid by you to us during the twelve-month period preceding the claim.</p>
+
+                        <h4>6. Contact</h4>
+                        <p>For support, questions, or licensing terms, contact: <a href="mailto:rajamohanreddysura123@gmail.com">rajamohanreddysura123@gmail.com</a>.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section" id="contact">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <span class="section-tag">Get in Touch</span>
+                    <h2 class="section-title">We'd love to hear from you</h2>
+                    <p class="contact-desc">Have questions about the SpeakUp AI keyboard features? Found a bug? Or want to request a custom category for conversation rehearsals? Reach out directly!</p>
+                    
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 0 0 2.22 0L21 8M5 19h14a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2z"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h4>Support Email</h4>
+                                <a href="mailto:rajamohanreddysura123@gmail.com">rajamohanreddysura123@gmail.com</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 0 1-2.827 0l-4.244-4.243a8 8 0 1 1 11.314 0z"/>
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 1 1-6 0 3 3 0 0 1 6 0z"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h4>Developer HQ</h4>
+                                <p>Hyderabad, India</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form-wrapper">
+                    <form class="contact-form" action="https://formsubmit.co/rajamohanreddysura123@gmail.com" method="POST" id="contact-form">
+                        <!-- Email settings -->
+                        <input type="hidden" name="_subject" value="New Support Message from Rehance Website">
+                        <input type="hidden" name="_captcha" value="false">
+                        
+                        <div class="form-group">
+                            <label for="form-name">Name</label>
+                            <input type="text" name="name" id="form-name" placeholder="John Doe" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="form-email">Email Address</label>
+                            <input type="email" name="email" id="form-email" placeholder="john@example.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="form-message">Message</label>
+                            <textarea name="message" id="form-message" rows="4" placeholder="How can we help you?" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Download CTA Section -->
+    <section class="download-section" id="download">
+        <div class="container text-center">
+            <h2 class="download-title">Ready to level up your communication?</h2>
+            <p class="download-subtitle">Download Rehance today and master your daily workspace and social interactions.</p>
+            <div class="download-buttons">
+                <!-- Premium Android styling download button -->
+                <a href="#" class="btn btn-primary btn-lg" onclick="event.preventDefault(); alert('APK download will start here.');">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M5 3h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2m10.7 7.7L12 7.03 8.3 10.7H11v4.6h2v-4.6h2.7M17 17H7v2h10v-2z"/>
+                    </svg>
+                    Download Direct APK
+                </a>
+            </div>
+            <p class="app-req">Compatible with Android 8.0 (API 26) and above</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <div class="brand-logo">
+                    <svg width="24" height="24" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect width="36" height="36" rx="10" fill="url(#footer-logo-grad)"/>
+                        <path d="M12 10H19C22.3137 10 25 12.6863 25 16C25 19.3137 22.3137 22 19 22H16V26H12V10ZM19 18C20.1046 18 21 17.1046 21 16C21 14.8954 20.1046 14 19 14H16V18H19Z" fill="white"/>
+                        <circle cx="21" cy="16" r="1.5" fill="#D0BCFF"/>
+                        <path d="M16 26H22" stroke="#D0BCFF" stroke-width="2" stroke-linecap="round"/>
+                        <defs>
+                            <linearGradient id="footer-logo-grad" x1="0" y1="0" x2="36" y2="36" gradientUnits="userSpaceOnUse">
+                                <stop stop-color="#6650a4"/>
+                                <stop offset="1" stop-color="#a855f7"/>
+                            </linearGradient>
+                        </defs>
+                    </svg>
+                    <span class="logo-text">Rehance</span>
+                </div>
+                <p>AI-Powered Conversation Coach & custom Smart Keyboard for Android devices.</p>
+            </div>
+            
+            <div class="footer-links">
+                <h4>Navigation</h4>
+                <a href="#features">Features</a>
+                <a href="#demo">Keyboard Demo</a>
+                <a href="#legal">Terms & Privacy</a>
+                <a href="#contact">Contact Support</a>
+            </div>
+
+            <div class="footer-links">
+                <h4>Platform</h4>
+                <span>Android 8.0+</span>
+                <span>Jetpack Compose</span>
+                <span>Groq API Integration</span>
+                <span>Gemini Core</span>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Rajamohan. All rights reserved. Made with ❤️ for smart communication.</p>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
