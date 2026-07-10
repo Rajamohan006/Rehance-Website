@@ -1131,46 +1131,30 @@ a:hover {
     color: var(--text-secondary);
 }
 
-.contact-form-wrapper {
-    background: var(--bg-surface);
-    border: 1px solid var(--border-dim);
-    border-radius: 20px;
-    padding: 2.5rem;
-}
-
-.contact-form {
+.contact-details-centered {
     display: flex;
-    flex-direction: column;
-    gap: 1.5rem;
+    justify-content: center;
+    gap: 4rem;
+    flex-wrap: wrap;
+    margin-top: 2rem;
 }
 
-.form-group {
-    display: flex;
-    flex-direction: column;
-    gap: 0.5rem;
+.text-left {
+    text-align: left;
 }
 
-.form-group label {
-    font-size: 0.85rem;
+.contact-email-link {
+    font-size: 1.1rem;
     font-weight: 600;
-    color: white;
-}
-
-.form-group input, .form-group textarea {
-    background: var(--bg-dark);
-    border: 1px solid var(--border-dim);
-    border-radius: 8px;
-    padding: 0.75rem 1rem;
-    color: white;
-    font-family: var(--font-body);
-    font-size: 0.9rem;
+    color: var(--primary-light) !important;
+    border-bottom: 1px dashed var(--primary-light);
+    padding-bottom: 2px;
     transition: var(--transition-smooth);
 }
 
-.form-group input:focus, .form-group textarea:focus {
-    outline: none;
-    border-color: var(--primary-light);
-    box-shadow: 0 0 0 2px var(--glow-primary);
+.contact-email-link:hover {
+    color: white !important;
+    border-color: white;
 }
 
 /* Download Section */
